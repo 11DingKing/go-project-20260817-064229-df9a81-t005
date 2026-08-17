@@ -1,0 +1,23 @@
+{
+  "supplier_files": [
+    "suppliers/catl.csv",
+    "suppliers/byd.csv",
+    "suppliers/lg.csv"
+  ],
+  "demand_forecast": [
+    {"quarter": "2026Q1", "vehicle_model": "ModelA", "demand": 10000, "production_start": "2026-01-15"},
+    {"quarter": "2026Q2", "vehicle_model": "ModelA", "demand": 12000, "production_start": "2026-04-10"},
+    {"quarter": "2026Q2", "vehicle_model": "ModelB", "demand": 8000, "production_start": "2026-06-01"}
+  ],
+  "material_quota_limits": {
+    "lithium": 10000,
+    "cobalt": 4000,
+    "nickel": 5000
+  },
+  "delivery_tolerance_days": 7,
+  "supplier_aliases": {
+    "CATL": ["CATL Ltd"],
+    "BYD": ["BYD Co"]
+  },
+  "output_path": "capcheck-report.json"
+}

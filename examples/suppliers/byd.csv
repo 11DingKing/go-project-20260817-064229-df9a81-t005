@@ -1,0 +1,3 @@
+supplier,quarter,committed_capacity,delivery_lead_days,region,material,material_quota,delivery_window_start,delivery_window_end,vehicle_model
+BYD,2026Q1,4000,25,Shenzhen,lithium,3000,2025-12-15,2026-01-12,ModelA
+BYD,2026Q2,13000,25,Shenzhen,nickel,3000,2026-04-01,2026-05-20,ModelB

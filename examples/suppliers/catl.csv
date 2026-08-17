@@ -1,0 +1,5 @@
+supplier,quarter,committed_capacity,delivery_lead_days,region,material,material_quota,delivery_window_start,delivery_window_end,vehicle_model
+CATL,2026Q1,5500,30,Anhui,lithium,3000,2025-12-01,2026-01-10,ModelA
+CATL,2026Q1,5500,30,Anhui,cobalt,1000,2025-12-01,2026-01-10,ModelA
+CATL,2026Q2,7000,30,Anhui,lithium,3000,2026-03-01,2026-03-25,ModelA
+CATL,2026Q2,7000,30,Anhui,nickel,2000,2026-03-01,2026-03-25,ModelA
